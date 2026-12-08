@@ -1,6 +1,6 @@
 cask "hanhcute" do
-  version "0.0.87"
-  sha256 "7f1d2ee565e8b9c634282ad37a0cb145cb6453477c7943dbf1d74f2e0311e171"
+  version "0.0.88"
+  sha256 "3c4d4e7b74d3043c9d7e9996cf79a37a4027d2002196b092f42b3705f623bd39"
 
   url "https://github.com/ductm104/Handy/releases/download/v#{version}/HanhCute_#{version}_aarch64.dmg"
   name "HanhCute"
