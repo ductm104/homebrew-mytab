@@ -13,9 +13,8 @@ cask "rectangle-ductm" do
   app "Rectangle.app"
 
   # App is not notarized; drop the quarantine flag so Gatekeeper lets it open.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/Rectangle.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/Rectangle.app"]
   end
 
   zap trash: [
